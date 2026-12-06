@@ -1,0 +1,2 @@
+model,acc_mean,acc_std,f1_macro_mean,drowsy_recall
+RandomForest,0.6635795066403806,0.04022740427738854,0.6597055682691115,0.665
